@@ -6,11 +6,9 @@ NumberItems = 0
 def IsEmpty():
     global NumberItems
     return NumberItems == 0
-
 def IsFull():
     global NumberItems
     return NumberItems == 5
-
 
 # Exercise 2
 def Enqueue(Data):
@@ -50,7 +48,6 @@ def Peek():
     if IsEmpty():
         return -1
     return Queue[HeadPointer]
-
 def ShowQueue():
     global Queue, HeadPointer, NumberItems
     if IsEmpty():
