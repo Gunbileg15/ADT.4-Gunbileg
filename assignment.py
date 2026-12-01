@@ -28,7 +28,6 @@ def Enqueue(Data):
     NumberItems = NumberItems + 1
     return True
 
-
 # Exercise 3
 def Dequeue():
     global Queue, HeadPointer, TailPointer, NumberItems
@@ -44,7 +43,6 @@ def Dequeue():
         HeadPointer = -1
         TailPointer = -1
     return Data
-
 
 # Exercise 4
 def Peek():
@@ -67,7 +65,6 @@ def ShowQueue():
         if Index == 5:
             Index = 0
     return Result
-
 
 # Exercise 5
 def Playlist(Songs, Plays):
